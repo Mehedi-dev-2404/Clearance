@@ -1,6 +1,6 @@
 # Clearance
 
-A financial transaction risk engine that intercepts every transfer before money moves, evaluates it against an AI reasoning layer, and either clears or blocks it — atomically. All decisions are persisted in a tamper-evident audit trail.
+A financial transaction risk engine that intercepts every transfer before money moves, evaluates it against an AI reasoning layer, and either clears or blocks it — atomically. All decisions are persisted in an audit trail.
 
 ---
 
